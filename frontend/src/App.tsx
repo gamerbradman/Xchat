@@ -60,7 +60,7 @@ function App() {
 
   useEffect(() => {
     if (step === 'chat' && room) {
-      const ws = new WebSocket('ws://localhost:8080');
+      const ws = new WebSocket('wss://xchat-qgku.onrender.com');
       socketRef.current = ws;
 
       ws.onopen = () => {
